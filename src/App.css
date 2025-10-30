@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+.chat-msg-robo{
+    display: inline-flex;
+    max-width: 70%;
+    margin-right: auto;
+    justify-content: start;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    background-color: lightgray;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+}
+
+.chat-msg-user{
+    display: inline-flex;
+    max-width: 50%;
+    margin-left: auto;
+    justify-content: end;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: lightblue;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem 0.5rem 1rem
+}
+
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
